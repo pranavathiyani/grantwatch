@@ -9,12 +9,12 @@
 
 ---
 
-## Live Stats · Last updated 2026-11-15
+## Live Stats · Last updated 2026-12-02
 
 | Metric | Count |
 |--------|-------|
 | 📋 Total grants indexed | **192** |
-| ✅ Open calls | **170** |
+| ✅ Open calls | **169** |
 | 🇮🇳 Indian agency grants | **0** |
 | 🌍 International grants | **2** |
 | 🎓 Fellowships | **61** |
@@ -27,7 +27,8 @@
 
 | Urgency | Grant | Agency | Deadline |
 |---------|-------|--------|----------|
-| 🔴 **2d** | ANRF Prime Minister Early Career Research Grant (PM-ECRG) 2026 | ANRF | 2026-12-02 |
+| 🔴 **0d** | ANRF Prime Minister Early Career Research Grant (PM-ECRG) 2026 | ANRF | 2026-12-02 |
+| 🟡 **29d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
 
 ---
 
