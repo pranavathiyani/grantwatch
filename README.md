@@ -27,8 +27,7 @@
 
 | Urgency | Grant | Agency | Deadline |
 |---------|-------|--------|----------|
-| 🔴 **0d** | ANRF Prime Minister Early Career Research Grant (PM-ECRG) 2026 | ANRF | 2026-12-02 |
-| 🟡 **29d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
+| 🟡 **28d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
 
 ---
 
