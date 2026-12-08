@@ -27,7 +27,7 @@
 
 | Urgency | Grant | Agency | Deadline |
 |---------|-------|--------|----------|
-| 🟡 **24d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
+| 🟡 **23d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
 
 ---
 
