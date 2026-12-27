@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-26",
+  "checked_on": "2026-12-27",
   "closing_7d": [
     {
       "id": "72b93ecd8e",
@@ -7,7 +7,7 @@
       "agency": "ANRF",
       "url": "https://anrfonline.in/ANRF/Ramanujan_fellowship",
       "deadline": "2026-12-31",
-      "days_left": 5,
+      "days_left": 4,
       "amount": "₹1,35,000/month + research grant (5 years)",
       "grant_type": "Fellowship"
     }
