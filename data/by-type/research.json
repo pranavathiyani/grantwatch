@@ -1,8 +1,8 @@
 {
   "category": "research",
-  "generated": "2026-12-16T01:56:10Z",
-  "total": 64,
-  "open": 55,
+  "generated": "2027-01-01T14:32:50Z",
+  "total": 72,
+  "open": 63,
   "grants": [
     {
       "id": "gates-gc001",
@@ -103,7 +103,7 @@
         "Technology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "0165247ee8",
@@ -123,7 +123,7 @@
         "Any"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "eac24038d3",
@@ -146,7 +146,7 @@
         "Traditional Knowledge"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "61fba2fa2e",
@@ -259,7 +259,7 @@
         "Any"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "3862e7c6b3",
@@ -304,7 +304,7 @@
         "Data Science"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "6bb2566a30",
@@ -328,7 +328,7 @@
         "Networks"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "92c2add159",
@@ -358,7 +358,7 @@
         "Advanced Materials"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "4a15141679",
@@ -380,7 +380,7 @@
         "Technology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "f5f5f45312",
@@ -406,7 +406,7 @@
         "Any AICTE discipline"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "2eb16ffa0d",
@@ -428,7 +428,7 @@
         "Management"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "16a1988c71",
@@ -452,7 +452,7 @@
         "Computer Science"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "299785b483",
@@ -479,7 +479,7 @@
         "Bioinformatics"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "b6d483505f",
@@ -504,7 +504,7 @@
         "AI/ML"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "2ba73488d5",
@@ -671,7 +671,7 @@
         "Interdisciplinary"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "c496d5a5ad",
@@ -696,7 +696,7 @@
         "Clinical Research"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "a96916afb7",
@@ -720,7 +720,7 @@
         "Clinical Research"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "2cda524f9e",
@@ -744,7 +744,7 @@
         "Translational Research"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "c52e14238c",
@@ -766,7 +766,7 @@
         "Health Sciences"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "a68d9c584a",
@@ -790,7 +790,7 @@
         "MedTech"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "a9a1825631",
@@ -813,7 +813,7 @@
         "Diagnostics"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "a395b7bffc",
@@ -837,7 +837,7 @@
         "Diagnostics"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "aa4aa3c183",
@@ -861,7 +861,7 @@
         "Translational Research"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "31cf6d9243",
@@ -888,7 +888,7 @@
         "Vaccines"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "7ddcf8c549",
@@ -913,7 +913,7 @@
         "Bioinformatics"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "e3a62860c6",
@@ -936,7 +936,7 @@
         "Interdisciplinary"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "3c1e43a4c4",
@@ -960,7 +960,7 @@
         "Clinical Research"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "4666401a2b",
@@ -984,7 +984,7 @@
         "Any"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "e38f834420",
@@ -1007,7 +1007,7 @@
         "Any"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "nih-fogarty-global-health-2026",
@@ -1053,7 +1053,7 @@
         "Any"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "b78925d18f",
@@ -1076,7 +1076,7 @@
         "Technology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "4741ab25ae",
@@ -1100,7 +1100,7 @@
         "Social Development"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "5e621443c4",
@@ -1124,7 +1124,7 @@
         "Any frontier area"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "7f1ffe7ccc",
@@ -1147,7 +1147,7 @@
         "Technology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "55e7ab887f",
@@ -1170,7 +1170,7 @@
         "Technology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "ff7ee534d9",
@@ -1196,7 +1196,7 @@
         "Microbiology"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "9df2d3cacb",
@@ -1268,7 +1268,7 @@
         "Food Science"
       ],
       "status": "open",
-      "last_updated": "2026-10-15"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "ac85b2f37a",
@@ -1319,6 +1319,198 @@
       "last_updated": "2026-11-01"
     },
     {
+      "id": "a05aeb9021",
+      "title": "Indian Council of Agricultural Research",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "Indian Council of Agricultural Research",
+      "url": "https://icar.gov.in/en",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "906705c8a0",
+      "title": "National Agricultural Science Fund (NASF)",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "National Agricultural Science Fund (NASF)",
+      "url": "https://icar.gov.in/en/national-agricultural-research-system",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "9fa300878d",
+      "title": "Research Technologies",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "Research Technologies",
+      "url": "https://icar.gov.in/en/research-and-technologies",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "da4947da5d",
+      "title": "Guidelines for follow-up action on performance assessment of incumbents holding Research Management Positions (RMPs) in Pay Level-14 in ICAR",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "Guidelines for follow-up action on performance assessment of incumbents holding Research Management Positions (RMPs) in Pay Level-14 in ICAR",
+      "url": "https://icar.gov.in/sites/default/files/Circulars/Guidelines_1.pdf",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "6ec6559454",
+      "title": "Padma Shri Awardee Farmers Share Grassroots Innovations at ICAR Panel Discussion on Kisan Diwas",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "28-Dec-2026 Padma Shri Awardee Farmers Share Grassroots Innovations at ICAR Panel Discussion on Kisan Diwas",
+      "url": "https://icar.gov.in/en/padma-shri-awardee-farmers-share-grassroots-innovations-icar-panel-discussion-kisan-diwas",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "6bc0aeaf86",
+      "title": "Research Institutes",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "Research Institutes Agricultural University",
+      "url": "https://icar.gov.in/en/institutes",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "5998e43b95",
+      "title": "Department of Agricultural Research and Education",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "Department of Agricultural Research and Education",
+      "url": "https://dare.gov.in/",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
+      "id": "7cdc640cdc",
+      "title": "NASF (National Agriculture Science Fund)",
+      "agency": "ICAR",
+      "country": "India",
+      "grant_type": "Research Grant",
+      "amount": "Varies",
+      "description": "NASF (National Agriculture Science Fund)",
+      "url": "https://icar.gov.in/en/national-agricultural-research-system",
+      "deadline": null,
+      "open_date": null,
+      "eligibility": [
+        "Faculty",
+        "Researcher",
+        "Indian Institution"
+      ],
+      "disciplines": [
+        "Agriculture",
+        "Animal Science",
+        "Food Science"
+      ],
+      "status": "open",
+      "last_updated": "2027-01-01"
+    },
+    {
       "id": "63ff80082f",
       "title": "ANRF JC Bose Grant 2026",
       "agency": "ANRF",
@@ -1338,7 +1530,7 @@
         "Engineering"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "7ef3799671",
@@ -1360,7 +1552,7 @@
         "Technology"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "5688001f61",
@@ -1384,7 +1576,7 @@
         "Computational Biology"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "f8e8cb30d9",
@@ -1410,7 +1602,7 @@
         "AMR"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "d90b01f9d6",
@@ -1433,7 +1625,7 @@
         "Biomedical"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "8b9073c526",
@@ -1457,7 +1649,7 @@
         "Technology"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "982fa7acce",
@@ -1480,7 +1672,7 @@
         "Theoretical Sciences"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "db9f6f7175",
@@ -1502,7 +1694,7 @@
         "Any"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "10c7db5722",
@@ -1525,7 +1717,7 @@
         "Technology"
       ],
       "status": "closed",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     }
   ]
 }

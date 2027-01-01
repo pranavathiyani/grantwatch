@@ -1,6 +1,6 @@
 {
   "category": "conference",
-  "generated": "2026-12-16T01:56:10Z",
+  "generated": "2027-01-01T14:32:50Z",
   "total": 3,
   "open": 3,
   "grants": [
@@ -50,7 +50,7 @@
         "Any life science"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     },
     {
       "id": "19b8303732",
@@ -73,7 +73,7 @@
         "Bioinformatics"
       ],
       "status": "open",
-      "last_updated": "2026-12-16"
+      "last_updated": "2027-01-01"
     }
   ]
 }

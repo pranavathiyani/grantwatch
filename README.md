@@ -9,12 +9,12 @@
 
 ---
 
-## Live Stats · Last updated 2026-12-16
+## Live Stats · Last updated 2027-01-01
 
 | Metric | Count |
 |--------|-------|
-| 📋 Total grants indexed | **192** |
-| ✅ Open calls | **168** |
+| 📋 Total grants indexed | **200** |
+| ✅ Open calls | **175** |
 | 🇮🇳 Indian agency grants | **0** |
 | 🌍 International grants | **2** |
 | 🎓 Fellowships | **61** |
@@ -27,7 +27,7 @@
 
 | Urgency | Grant | Agency | Deadline |
 |---------|-------|--------|----------|
-| 🔴 **0d** | ANRF Ramanujan Fellowship 2026 | ANRF | 2026-12-31 |
+| — | No grants closing in 30 days | — | — |
 
 ---
 
